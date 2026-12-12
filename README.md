@@ -24,12 +24,6 @@ The program uses a `switch` statement to execute the selected operation.
 - Arithmetic Operators
 - Type Casting
 
-## 💻 How to Run
-1. Clone or download this repository.
-2. Open the `.c` file in a C compiler or IDE.
-3. Compile and run the program.
-4. Select an operation from the menu.
-5. Enter two numbers to get the result.
 
 ## 📷 Sample Output
 
