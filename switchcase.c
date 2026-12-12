@@ -11,28 +11,28 @@ int main()
 	switch(choice)
 	{
 		case 1:
-			printf("enter the numbers \n");
+			printf("enter two numbers \n");
 			scanf("%d %d",&a,&b);
 			c=a+b;
 			printf("addition = %d",c);
 			break;
 			
 			case 2:
-			printf("enter the numbers \n");
+			printf("enter two numbers \n");
 			scanf("%d %d",&a,&b);
 			c=a-b;
 			printf("substraction = %d",c);
 			break;
 			
 			case 3:
-			printf("enter the numbers \n");
+			printf("enter two numbers \n");
 			scanf("%d %d",&a,&b);
 			c=a*b;
 			printf("multiplication = %d",c);
 			break;
 			
 			case 4:
-			printf("enter the numbers \n");
+			printf("enter two numbers \n");
 			scanf("%d %d",&a,&b);
 			div=(float)a/b;
 			printf("divsion = %.2f",div);
