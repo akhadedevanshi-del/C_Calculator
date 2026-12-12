@@ -48,8 +48,3 @@ Enter two numbers:
 Addition = 15
 ```
 
-## 🎯 Learning Outcome
-This project helped me understand how to use switch-case statements to create menu-driven programs and perform arithmetic operations in C.
-
-## 👩‍💻 Author
-Created as part of my C programming practice.
